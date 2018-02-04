@@ -22,4 +22,4 @@ Below is screens that this ui kit has
 [[https://github.com/atherdon/recipe-app-react-native/blob/master/data/1357/34623808-cc0584ce-f263-11e7-87f6-61664a810437.png|alt=octocat]]
 
 
-Link to files and stuff:
+Link to files and stuff: https://drive.google.com/drive/u/0/folders/0BxMP7TXKIR_pbjRhRlJvTjYxNmM
